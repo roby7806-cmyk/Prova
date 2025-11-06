@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polo Diagnostico Salute+</title>
+  <style>
+    /* Reset di base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      color: #333;
+      background-color: #f9f9f9;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                  url('https://images.unsplash.com/photo-1588776814546-ec7d8c1b9b15?auto=format&fit=crop&w=1600&q=80')
+                  center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      background: #0a7dc2;
+      color: white;
+      padding: 12px 28px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #055a8a;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #0a7dc2;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 25px;
+      text-align: center;
+    }
+
+    .card img {
+      width: 70px;
+      margin-bottom: 15px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    input, textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+      width: 100%;
+    }
+
+    footer {
+      background: #0a7dc2;
+      color: white;
+      text-align: center;
+      padding: 25px 10px;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #fff;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Polo Diagnostico Salute+</h1>
+    <p>Tecnologia, competenza e attenzione alla persona per una diagnosi sicura e veloce.</p>
+    <a href="#contatti" class="btn">Prenota ora</a>
+  </header>
+
+  <section id="chi-siamo">
+    <h2>Chi Siamo</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      Il Polo Diagnostico Salute+ nasce con l’obiettivo di offrire servizi medici e diagnostici di alta qualità, 
+      unendo professionalità, tecnologia all’avanguardia e attenzione al paziente. 
+      La nostra missione è garantire diagnosi rapide, precise e personalizzate.
+    </p>
+  </section>
+
+  <section id="servizi">
+    <h2>I Nostri Servizi</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://img.icons8.com/fluency/96/000000/x-ray.png" alt="Radiologia">
+        <h3>Radiologia Digitale</h3>
+        <p>Diagnostica per immagini con apparecchiature digitali di ultima generazione.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/fluency/96/000000/mri.png" alt="Risonanza">
+        <h3>Risonanza Magnetica</h3>
+        <p>Esami ad alta risoluzione per diagnosi approfondite e non invasive.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/fluency/96/000000/test-tube.png" alt="Analisi">
+        <h3>Analisi di Laboratorio</h3>
+        <p>Analisi cliniche, microbiologiche e genetiche con risultati rapidi e precisi.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/fluency/96/000000/heart-health.png" alt="Cardiologia">
+        <h3>Cardiologia</h3>
+        <p>Visite specialistiche e diagnostica cardiologica avanzata.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="perche">
+    <h2>Perché Sceglierci</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Tempi Rapidi</h3>
+        <p>Prenotazioni e risultati in tempi brevi grazie a un’organizzazione efficiente.</p>
+      </div>
+      <div class="card">
+        <h3>Equipe Specializzata</h3>
+        <p>Professionisti con anni di esperienza nelle principali discipline diagnostiche.</p>
+      </div>
+      <div class="card">
+        <h3>Tecnologia Avanzata</h3>
+        <p>Utilizziamo apparecchiature di ultima generazione per risultati affidabili.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contatti">
+    <h2>Contattaci</h2>
+    <form>
+      <input type="text" name="nome" placeholder="Nome e Cognome" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="tel" name="telefono" placeholder="Telefono">
+      <textarea name="messaggio" rows="4" placeholder="Scrivi il tuo messaggio..." required></textarea>
+      <button type="submit" class="btn">Invia Richiesta</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Polo Diagnostico Salute+ &copy; 2025 – Tutti i diritti riservati.</p>
+    <p><a href="#">Privacy Policy</a> | <a href="#">Cookie Policy</a></p>
+  </footer>
+</body>
+</html>
